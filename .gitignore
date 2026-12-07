@@ -1,0 +1,11 @@
+﻿.env
+__pycache__/
+node_modules/
+web/dist/
+npm-install.log
+.superdesign/tmp/
+
+giftbox-deploy.zip
+Конкурс/
+*.pdf
+.superdesign/

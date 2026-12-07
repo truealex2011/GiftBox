@@ -1,0 +1,24 @@
+{
+  "name": "giftbox-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/onest": "^5.2.0",
+    "@fontsource-variable/unbounded": "^5.2.0",
+    "preact": "^10.24.0",
+    "qrcode": "^1.5.4",
+    "socket.io-client": "^4.8.0"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "^2.9.0",
+    "@types/qrcode": "^1.5.5",
+    "typescript": "^5.6.0",
+    "vite": "^5.4.0"
+  }
+}
